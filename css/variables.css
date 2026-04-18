@@ -1,0 +1,77 @@
+/* css/variables.css */
+
+:root{
+
+  /* Colors */
+  --primary:#3b82f6;
+  --secondary:#f97316;
+  --dark:#111827;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --light:#f8fafc;
+  --white:#ffffff;
+  --border:#e5e7eb;
+
+  /* Gradients */
+  --gradient-main:linear-gradient(90deg,#3b82f6,#f97316);
+  --gradient-soft:linear-gradient(135deg,#60a5fa,#fb923c);
+
+  /* Layout */
+  --container-width:1200px;
+  --section-gap:100px;
+  --radius-sm:12px;
+  --radius-md:18px;
+  --radius-lg:28px;
+
+  /* Shadows */
+  --shadow-sm:0 4px 12px rgba(0,0,0,0.06);
+  --shadow-md:0 10px 25px rgba(0,0,0,0.08);
+
+  /* Typography */
+  --font-main:'Inter', sans-serif;
+
+  --fs-xs:14px;
+  --fs-sm:16px;
+  --fs-md:18px;
+  --fs-lg:22px;
+  --fs-xl:42px;
+  --fs-xxl:64px;
+
+  --fw-regular:400;
+  --fw-medium:500;
+  --fw-semibold:600;
+  --fw-bold:700;
+  --fw-extrabold:800;
+
+  /* Spacing */
+  --space-xs:8px;
+  --space-sm:12px;
+  --space-md:18px;
+  --space-lg:28px;
+  --space-xl:40px;
+  --space-xxl:60px;
+
+  /* Transition */
+  --transition:all .3s ease;
+
+}
+
+
+/* Tablet */
+@media (max-width:991px){
+  :root{
+    --fs-xxl:52px;
+    --fs-xl:36px;
+    --section-gap:80px;
+  }
+}
+
+/* Mobile */
+@media (max-width:767px){
+  :root{
+    --fs-xxl:38px;
+    --fs-xl:28px;
+    --fs-lg:20px;
+    --section-gap:60px;
+  }
+}

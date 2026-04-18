@@ -1,0 +1,170 @@
+/* HERO SECTION */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding: 40px 20px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #00c6ff, #ff6a6a);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-content p {
+  margin: 15px 0;
+  color: #666;
+  font-size: 18px;
+}
+
+/* CTA Button */
+.btn {
+  margin-top: 20px;
+  font-size: 16px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Floating Shapes */
+#hero::before {
+  content: "";
+  width: 150px;
+  height: 150px;
+  background: #00c6ff;
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: float 6s infinite ease-in-out;
+}
+
+#hero::after {
+  content: "";
+  width: 120px;
+  height: 120px;
+  background: #ff6a6a;
+  position: absolute;
+  bottom: 10%;
+  right: 10%;
+  opacity: 0.3;
+  animation: float 8s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+/* FEATURES */
+#features {
+  background: #f9f9f9;
+  text-align: center;
+}
+
+#features h2 {
+  font-size: 36px;
+}
+
+#features p {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Divider */
+#features p::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #00c6ff, #ff6a6a);
+  margin: 10px auto;
+}
+
+/* Carousel */
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel button {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Cards */
+.carousel-track {
+  display: flex;
+  overflow: hidden;
+}
+
+.carousel-item {
+  min-width: 280px;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.carousel-item:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-top: 10px;
+}
+/* TABLET */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .carousel-item {
+    min-width: 240px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 26px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+  }
+
+  .carousel {
+    flex-direction: column;
+  }
+
+  .carousel-track {
+    width: 100%;
+  }
+}

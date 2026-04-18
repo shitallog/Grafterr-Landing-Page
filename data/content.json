@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "title": "We are a modern technology provider",
+    "subtitle": "Helping businesses grow digitally",
+    "cta": "Get Started"
+  },
+  "features": {
+    "title": "Solutions to grow your business",
+    "subtitle": "Our powerful tools",
+   "products": [
+      {
+        "name": "Point of Sale",
+        "image": "assets/images/p2.jpeg"
+      },
+      {
+        "name": "Self-service",
+        "image": "assets/images/p3.jpeg"
+      },
+      {
+        "name": "Kitchen Management",
+        "image": "assets/images/p4.avif"
+      }
+    ]
+  }
+}
